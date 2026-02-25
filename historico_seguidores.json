@@ -1,0 +1,38 @@
+[
+    {
+        "data_coleta": "2026-02-24 22:39:22",
+        "dados": [
+            {
+                "rede_social": "Instagram",
+                "usuario": "marquinhostrad",
+                "seguidores": 79955,
+                "seguindo": 5990,
+                "publicacoes": 3457
+            },
+            {
+                "rede_social": "Facebook",
+                "pagina": "https://www.facebook.com/MarquinhosTradD",
+                "seguidores": 0,
+                "curtidas_da_pagina": 0
+            }
+        ]
+    },
+    {
+        "data_coleta": "2026-02-24 22:42:01",
+        "dados": [
+            {
+                "rede_social": "Instagram",
+                "usuario": "marquinhostrad",
+                "seguidores": 79955,
+                "seguindo": 5990,
+                "publicacoes": 3457
+            },
+            {
+                "rede_social": "Facebook",
+                "pagina": "marquinhostrad",
+                "seguidores": 136306,
+                "curtidas_da_pagina": 136306
+            }
+        ]
+    }
+]
